@@ -79,4 +79,4 @@ MTD Revenue = TOTALMTD([Total Sales], 'Calendar'[Date])
 
 ---
 *Author:* Aqsa Shaikh  
-*GitHub:* github.com/shaikhaqsa310
+🔗 [LinkedIn](https://www.linkedin.com/in/aqsashaikh06) | [GitHub](https://github.com/shaikhaqsa310)
