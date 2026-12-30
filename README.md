@@ -78,5 +78,12 @@ MTD Revenue = TOTALMTD([Total Sales], 'Calendar'[Date])
 3. Use the *Year, **Region, and **Month* slicers to filter the report interactively.
 
 ---
-*Author:* Aqsa Shaikh  
-🔗 [LinkedIn](https://www.linkedin.com/in/aqsashaikh06) | [GitHub](https://github.com/shaikhaqsa310)
+## 👩‍💻 Author
+
+**Aqsa Shaikh**
+
+* 💼 Aspiring Data Analyst | Python • SQL • Excel • Power BI
+
+* 🔗 [LinkedIn](https://www.linkedin.com/in/aqsashaikh06) | [GitHub](https://github.com/shaikhaqsa310)
+
+
