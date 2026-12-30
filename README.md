@@ -63,3 +63,20 @@ Avg Revenue / Customer = DIVIDE([Total Sales], [Total Customers], 0)
 YTD Revenue = TOTALYTD([Total Sales], 'Calendar'[Date])
 
 MTD Revenue = TOTALMTD([Total Sales], 'Calendar'[Date])
+
+```
+---
+
+## 🛠️ Tools & Skills Used
+- *Power BI Desktop* (Data Modeling, Interactive Visuals, Custom Theme)
+- *Power Query* (Data Cleaning & Transformation)
+- *DAX* (KPI Calculations & Time Intelligence)
+
+## 🚀 How to Use
+1. Clone or download this repository.
+2. Open the .pbix file in *Power BI Desktop*.
+3. Use the *Year, **Region, and **Month* slicers to filter the report interactively.
+
+---
+*Author:* Aqsa Shaikh  
+*GitHub:* 
